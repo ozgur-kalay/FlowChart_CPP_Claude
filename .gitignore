@@ -1,0 +1,17 @@
+# Build output
+build/
+.cache/
+compile_commands.json
+
+# Personal / machine-specific
+.vscode/
+app_settings.json
+
+# Test and working projects (charts are personal data)
+FlowChart Projects/
+Projects/
+*.zip
+
+# User fonts: only the readme is part of the repo
+ImportedFonts/*
+!ImportedFonts/readme.txt

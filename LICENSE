@@ -1,0 +1,47 @@
+FlowChart - Proprietary Licence
+
+Copyright (c) 2026 Ozgur Kalay. All rights reserved.
+
+1. Ownership. FlowChart, including its source code, binaries, installers,
+   icons, documentation and all other files in this repository (together,
+   "the Software"), is the property of Ozgur Kalay ("the Owner").
+
+2. No rights granted. No licence or right of any kind is granted to anyone,
+   whether expressly, by implication, estoppel or otherwise. Without the
+   Owner's prior written permission, you may not, in whole or in part:
+     (a) use, run or install the Software;
+     (b) copy, reproduce or download the Software, except as described in
+         section 3;
+     (c) modify, translate, adapt or create derivative works of it;
+     (d) distribute, publish, share, sell, rent, lend, sublicense or
+         otherwise make it available to anyone;
+     (e) reverse engineer, decompile or disassemble any binary of it;
+     (f) remove or alter this notice or any copyright notice;
+     (g) use any part of it to train, fine-tune or evaluate machine-learning
+         or artificial-intelligence systems.
+
+3. Viewing. Where the source is visible on a hosting service such as
+   GitHub, you may view it in your web browser, and that service may make
+   the copies its own terms of service require. This gives you no other
+   right, including any right to use, copy or modify the Software.
+
+4. Permission. Any permission must be given by the Owner personally and in
+   writing. It applies only to the person, purpose and period stated in
+   it, and may be withdrawn at any time unless it says otherwise.
+   Exception: if the Owner personally gives you a FlowChart installer, you
+   may install and use that copy on your own computers for your own
+   purposes. This does not allow you to pass the installer or the
+   Software on to anyone else.
+
+5. Third-party components. Parts of the Software come from others and
+   remain under their own licences. See THIRD_PARTY_NOTICES.md. Nothing in
+   this licence limits the rights those licences give.
+
+6. No warranty. The Software is provided "as is", without warranty of any
+   kind, express or implied. The Owner is not liable for any claim, damage
+   or loss arising from the Software or its use, to the fullest extent the
+   law allows.
+
+7. Law. This licence is governed by the laws of England and Wales.
+
+For permission, contact the Owner through GitHub.

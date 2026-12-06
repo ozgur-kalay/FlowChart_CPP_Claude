@@ -1,8 +1,8 @@
 # Third-party notices
 
 FlowChart includes or links the following components. Each keeps its own
-licence, reproduced or referenced below. FlowChart's own licence (LICENSE)
-does not apply to them.
+licence, reproduced or referenced below. FlowChart's own MIT licence
+(LICENSE) covers FlowChart's code, not these.
 
 ## nlohmann/json 3.12.0
 

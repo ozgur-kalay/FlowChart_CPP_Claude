@@ -6,9 +6,8 @@ are organised into projects and saved automatically.
 
 Version 1.0.0. Written in C++20 with raylib.
 
-**Proprietary software. All rights reserved.** No use, copying, modification
-or distribution without written permission from the owner. See
-[LICENSE](LICENSE).
+Licensed under the [MIT License](LICENSE): free to use, change and share,
+as long as the copyright notice is kept.
 
 ## Building (Windows)
 
